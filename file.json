@@ -1,0 +1,614 @@
+{
+    "quiz": [
+        {
+            "category": "Array MCQs",
+            "questions": [
+                {
+                    "question": "What is an array?",
+                    "options": [
+                        "Collection of different data types",
+                        "Collection of same data type elements",
+                        "Function",
+                        "Pointer"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Array index starts from?",
+                    "options": [
+                        "1",
+                        "-1",
+                        "0",
+                        "Depends on compiler"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which data structure stores elements in contiguous memory?",
+                    "options": [
+                        "Linked List",
+                        "Tree",
+                        "Graph",
+                        "Array"
+                    ],
+                    "answer": "D"
+                },
+                {
+                    "question": "What is the time complexity of accessing an element in array?",
+                    "options": [
+                        "O(n)",
+                        "O(log n)",
+                        "O(1)",
+                        "O(n²)"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which operation is slow in array?",
+                    "options": [
+                        "Access",
+                        "Traversal",
+                        "Insertion at beginning",
+                        "Reading"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which symbol is used for array indexing?",
+                    "options": [
+                        "()",
+                        "{}",
+                        "[]",
+                        "<>"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Size of array is usually?",
+                    "options": [
+                        "Dynamic",
+                        "Fixed",
+                        "Infinite",
+                        "Unknown"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which is a valid array declaration in C++?",
+                    "options": [
+                        "int arr[5];",
+                        "array int[5];",
+                        "int[5] arr;",
+                        "arr int[5];"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Array elements are stored in?",
+                    "options": [
+                        "Random locations",
+                        "Stack only",
+                        "Continuous locations",
+                        "Heap only"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which searching algorithm works best on sorted arrays?",
+                    "options": [
+                        "Linear Search",
+                        "Binary Search",
+                        "DFS",
+                        "BFS"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Maximum elements in int arr[10] are?",
+                    "options": [
+                        "9",
+                        "10",
+                        "11",
+                        "Infinite"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "What is multidimensional array?",
+                    "options": [
+                        "Single variable",
+                        "Array inside array",
+                        "Function",
+                        "Pointer only"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which loop is commonly used to traverse arrays?",
+                    "options": [
+                        "for loop",
+                        "while loop",
+                        "do-while loop",
+                        "All of these"
+                    ],
+                    "answer": "D"
+                },
+                {
+                    "question": "Array insertion in middle requires?",
+                    "options": [
+                        "No shifting",
+                        "Shifting elements",
+                        "Sorting",
+                        "Deletion"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which array stores rows and columns?",
+                    "options": [
+                        "1D Array",
+                        "2D Array",
+                        "Character Array",
+                        "Pointer Array"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which is NOT an advantage of array?",
+                    "options": [
+                        "Fast access",
+                        "Easy traversal",
+                        "Dynamic size",
+                        "Less memory overhead"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which data structure uses index values?",
+                    "options": [
+                        "Stack",
+                        "Queue",
+                        "Linked List",
+                        "Array"
+                    ],
+                    "answer": "D"
+                },
+                {
+                    "question": "What happens if array index exceeds size?",
+                    "options": [
+                        "Error / Garbage value",
+                        "Correct output",
+                        "Sorting",
+                        "Compilation stops"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Array can store?",
+                    "options": [
+                        "Same data type",
+                        "Different data type together",
+                        "Only integers",
+                        "Only characters"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Which search checks elements one by one?",
+                    "options": [
+                        "Binary Search",
+                        "Linear Search",
+                        "Merge Sort",
+                        "Quick Sort"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "What is the first element of arr[5]?",
+                    "options": [
+                        "arr[1]",
+                        "arr[5]",
+                        "arr[0]",
+                        "arr[-1]"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which memory is used for local arrays?",
+                    "options": [
+                        "ROM",
+                        "Stack",
+                        "Cache",
+                        "Register"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Array is best for?",
+                    "options": [
+                        "Random access",
+                        "Dynamic insertion",
+                        "Frequent deletion",
+                        "Memory wastage"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Which sorting algorithm divides array into halves?",
+                    "options": [
+                        "Bubble Sort",
+                        "Merge Sort",
+                        "Selection Sort",
+                        "Insertion Sort"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "What is the last index of array size 8?",
+                    "options": [
+                        "8",
+                        "7",
+                        "6",
+                        "9"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which array type stores text?",
+                    "options": [
+                        "Float array",
+                        "Character array",
+                        "Integer array",
+                        "Double array"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Arrays are stored in which order?",
+                    "options": [
+                        "Sequential",
+                        "Random",
+                        "Circular",
+                        "Hierarchical"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Which operation removes an element from array?",
+                    "options": [
+                        "Traversal",
+                        "Deletion",
+                        "Searching",
+                        "Sorting"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Binary search complexity is?",
+                    "options": [
+                        "O(n²)",
+                        "O(n)",
+                        "O(log n)",
+                        "O(1)"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which is a limitation of array?",
+                    "options": [
+                        "Fixed size",
+                        "Fast access",
+                        "Simple structure",
+                        "Easy traversal"
+                    ],
+                    "answer": "A"
+                }
+            ]
+        },
+        {
+            "category": "Linked List MCQs",
+            "questions": [
+                {
+                    "question": "Linked List is a?",
+                    "options": [
+                        "Linear data structure",
+                        "Non-linear structure",
+                        "Algorithm",
+                        "Function"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Linked List stores elements in?",
+                    "options": [
+                        "Contiguous memory",
+                        "Random memory locations",
+                        "ROM",
+                        "Cache"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Each node in singly linked list contains?",
+                    "options": [
+                        "Data only",
+                        "Address only",
+                        "Data and next pointer",
+                        "Previous pointer only"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "First node of linked list is called?",
+                    "options": [
+                        "Tail",
+                        "Head",
+                        "Root",
+                        "Top"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Last node points to?",
+                    "options": [
+                        "Head",
+                        "Random node",
+                        "NULL",
+                        "Itself"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Linked List size is?",
+                    "options": [
+                        "Fixed",
+                        "Dynamic",
+                        "Constant",
+                        "Limited to 10"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which operation is fast in linked list?",
+                    "options": [
+                        "Random access",
+                        "Insertion at beginning",
+                        "Binary search",
+                        "Indexing"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which pointer stores next node address?",
+                    "options": [
+                        "prev",
+                        "temp",
+                        "next",
+                        "head"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Accessing nth node in linked list takes?",
+                    "options": [
+                        "O(1)",
+                        "O(log n)",
+                        "O(n)",
+                        "O(n²)"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which linked list has two pointers?",
+                    "options": [
+                        "Singly Linked List",
+                        "Circular Linked List",
+                        "Doubly Linked List",
+                        "Array"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Circular linked list last node points to?",
+                    "options": [
+                        "NULL",
+                        "Previous node",
+                        "Head node",
+                        "Random node"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which is NOT advantage of linked list?",
+                    "options": [
+                        "Dynamic size",
+                        "Easy insertion",
+                        "Fast random access",
+                        "Easy deletion"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Memory in linked list is allocated?",
+                    "options": [
+                        "Dynamically",
+                        "Statically",
+                        "Sequentially",
+                        "None"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Which operator is used for dynamic memory in C++?",
+                    "options": [
+                        "malloc",
+                        "alloc",
+                        "new",
+                        "create"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Linked list uses?",
+                    "options": [
+                        "Indexes",
+                        "Pointers",
+                        "Arrays",
+                        "Loops only"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Deleting first node requires changing?",
+                    "options": [
+                        "tail",
+                        "head",
+                        "index",
+                        "loop"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which traversal starts from head?",
+                    "options": [
+                        "Tree traversal",
+                        "Graph traversal",
+                        "Linked list traversal",
+                        "Sorting"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Which linked list allows backward traversal?",
+                    "options": [
+                        "Singly Linked List",
+                        "Doubly Linked List",
+                        "Circular Singly",
+                        "Stack"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Pointer containing NULL means?",
+                    "options": [
+                        "Empty address",
+                        "Integer value",
+                        "Array index",
+                        "Data node"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Which structure is used to create node?",
+                    "options": [
+                        "class",
+                        "struct",
+                        "loop",
+                        "switch"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Insertion at beginning complexity is?",
+                    "options": [
+                        "O(1)",
+                        "O(n)",
+                        "O(log n)",
+                        "O(n²)"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Which node has no next node?",
+                    "options": [
+                        "Head",
+                        "Middle",
+                        "Tail",
+                        "Root"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Linked List is better than array for?",
+                    "options": [
+                        "Fixed size data",
+                        "Frequent insertions",
+                        "Random access",
+                        "Binary search"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which linked list forms a circle?",
+                    "options": [
+                        "Doubly Linked List",
+                        "Circular Linked List",
+                        "Array",
+                        "Queue"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Extra memory in linked list is used for?",
+                    "options": [
+                        "Data",
+                        "Pointer storage",
+                        "Loops",
+                        "Functions"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Which search is commonly used in linked list?",
+                    "options": [
+                        "Binary Search",
+                        "Linear Search",
+                        "DFS",
+                        "BFS"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "What is node?",
+                    "options": [
+                        "Variable",
+                        "Data structure element",
+                        "Loop",
+                        "Compiler"
+                    ],
+                    "answer": "B"
+                },
+                {
+                    "question": "Linked list insertion in middle requires?",
+                    "options": [
+                        "Pointer adjustment",
+                        "Sorting",
+                        "Indexing",
+                        "Compilation"
+                    ],
+                    "answer": "A"
+                },
+                {
+                    "question": "Which linked list has next and previous pointers?",
+                    "options": [
+                        "Singly",
+                        "Circular",
+                        "Doubly",
+                        "Stack"
+                    ],
+                    "answer": "C"
+                },
+                {
+                    "question": "Main disadvantage of linked list?",
+                    "options": [
+                        "Dynamic size",
+                        "Extra pointer memory",
+                        "Easy insertion",
+                        "Flexibility"
+                    ],
+                    "answer": "B"
+                }
+            ]
+        }
+    ]
+}
